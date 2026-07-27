@@ -41,7 +41,7 @@ A small static website showcasing Mirtilo The Dog™, built to practice HTML and
 | --- | --- | --- | --- |
 | **Rank 05** | | | |
 | CPP Modules 05–09 🚧 | C++, Makefile | Exceptions, casts, templates, containers | Advanced C++ modules covering exception handling, type casting, templates and the STL. *In progress.* |
-| [ft_irc](https://github.com/beatrizfiochi/ft_irc) | C++, Sockets, Makefile, TCP/IP | Network programming, IRC protocol, I/O multiplexing | A custom IRC server built from scratch with socket programming, supporting multiple clients, channels, authentication and core IRC commands. |
+| [ft_irc](https://github.com/beatrizfiochi/ft_irc) | C++, Sockets, Makefile, TCP/IP | Network programming, IRC protocol, I/O multiplexing | A custom IRC server built from scratch with socket programming, supporting multiple clients, channels, authentication and core IRC commands. Built with [@djunho](https://github.com/djunho) and [@cmoura-p](https://github.com/cmoura-p).|
 | **Rank 04** | | | |
 | [CPP Modules 00–04](https://github.com/beatrizfiochi/CPP_modules_R4) | C++, Makefile, Standard Library | Object-oriented programming | Progressive modules introducing C++ and OOP: classes, inheritance, polymorphism, and memory management. |
 | [Cub3D](https://github.com/beatrizfiochi/cub3D) | C, MiniLibX, Makefile | Raycasting, 3D projection, game engine basics | A 3D raycasting engine inspired by Wolfenstein 3D: rendering, player movement, collision detection, texture mapping and animated sprites. Built with [@djunho](https://github.com/djunho). |
