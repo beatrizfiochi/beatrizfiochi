@@ -73,6 +73,9 @@
 [Mirtilo The Dog - Webpage](https://github.com/beatrizfiochi/mirtilo_the_dog_webpage)
 A small static website showcasing Mirtilo The Dog™, built to practice HTML and CSS fundamentals with Bootstrap, responsive design, and dynamic page rendering using JSON data.
 
+[Teagus - Teatro Amador de Gulpilhares Website](https://github.com/beatrizfiochi/teagus)  
+A full-stack institutional website with an administration area developed for an amateur theatre group. Built with PHP (without framework), MySQL, Bootstrap, and vanilla JavaScript, featuring user authentication, role-based access control, email contact system, password recovery, and internal management of plays, characters, and cast assignments.
+
 ## 42 Common Core Projects:
 |Project | Tools | Notions | Description|
 |:---:|:---:|:---:|:---:|
