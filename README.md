@@ -35,6 +35,13 @@ A small static website showcasing Mirtilo The Dog™, built to practice HTML and
 
 `HTML5` `CSS3` `Bootstrap` `JavaScript`
 
+## Cesae Digital - Final Project
+### [We.Did.It](https://github.com/beatrizfiochi/We.Did.It)
+
+A full-stack institutional newsletter management platform developed as a final project for the CESAE Digital Software Developer course. Enables contributors to submit news and testimonials, while administrators manage content approval and compile approved submissions into newsletter editions.
+
+`PHP` `Laravel` `React` `Inertia.js` `Tailwind CSS` `MySQL` `Vite`
+
 ## 42 Common Core
 
 | Project | Tools | Key concepts | Description |
