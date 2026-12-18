@@ -39,7 +39,10 @@ A small static website showcasing Mirtilo The Dog™, built to practice HTML and
 
 | Project | Tools | Key concepts | Description |
 | --- | --- | --- | --- |
+| **Rank 06** | | | |
+| [ft_transcendence](https://github.com/djunho/daka) | React, TypeScript, Python, FastAPI, MariaDB, SQLAlchemy, WebSockets, Docker, GitHub Actions | Full-stack development, REST APIs, real-time communication, authentication, OAuth, database transactions, concurrency, observability, CI/CD | A full-stack web application for exchanging second-hand items without money, featuring user accounts, listings, favorites, friendships and real-time private negotiations. Built collaboratively with React and FastAPI, integrating WebSockets, OAuth authentication, transactional trade management, automated testing, monitoring and containerized deployment. |
 | **Rank 05** | | | |
+| [Inception](https://github.com/beatrizfiochi/Inception) | Docker, Docker Compose, NGINX, WordPress, PHP-FPM, MariaDB, Debian, Makefile | Containerization, service orchestration, network isolation, TLS, persistent volumes, system administration | A containerized web infrastructure built from scratch using Docker Compose, with isolated NGINX, WordPress and MariaDB services. Configured HTTPS, inter-container networking, persistent storage and secure secrets management, focusing on deployment, service orchestration and system administration. |
 | [CPP Modules 05–09](https://github.com/beatrizfiochi/CPP_modules_R5/tree/main) | C++, Makefile | Exceptions, casts, templates, containers | Advanced C++ modules covering exception handling, type casting, templates and the STL. |
 | [ft_irc](https://github.com/beatrizfiochi/ft_irc) | C++, Sockets, Makefile, TCP/IP | Network programming, IRC protocol, I/O multiplexing | A custom IRC server built from scratch with socket programming, supporting multiple clients, channels, authentication and core IRC commands. Built with [@djunho](https://github.com/djunho) and [@cmoura-p](https://github.com/cmoura-p).|
 | **Rank 04** | | | |
