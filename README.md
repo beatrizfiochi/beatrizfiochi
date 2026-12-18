@@ -10,12 +10,13 @@
 
 ## About me
 
-I'm a software developer with hands-on experience building low-level and full-stack applications through project-based learning at **42 Porto** and **CESAE Digital**. I've worked with C, C++, Java, Unix systems, and web technologies, focusing on problem-solving, code quality, and collaboration. I'm looking to grow in a professional environment and contribute to real-world projects.
+Junior Software Developer who moved into tech from veterinary medicine. I completed the Common Core at 42 Porto and the Full-Stack program at CESAE Digital, then interned at Millennium BCP, where I built AI tooling to modernize legacy front-ends and reviewed C#/ASP.NET code.
 
-- 🛠️ Currently working on my **Rank 05** projects at 42 Porto
-- 📍 Based in Porto, Portugal — open to junior / internship roles, on-site or remote
+- 🎓 42 Porto Common Core completed: C, C++, Unix, algorithms
+- 💼 Recent internship: AI agents & LLM workflows, C#/ASP.NET in a banking environment
+- 📍 Based in Porto, Portugal. Open to junior and trainee roles
 - 🗣️ Portuguese (native) · English (B2)
-- 📫 Reach me at **biafiochi@gmail.com**
+- 📫 biafiochi@gmail.com
 
 ## Personal projects
 
